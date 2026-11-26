@@ -24,7 +24,7 @@ const Hero = () => {
                   variant="outline"
                   className="h-9 rounded-full border-white/10 bg-primary/10 px-4 text-sm font-medium text-primary"
                 >
-                  {site.yearsInBusiness}+ years in YouTube growth
+                  {site.channelsExperience} channels · {site.yearsInBusiness}+ years
                 </Badge>
               </div>
 
@@ -33,13 +33,17 @@ const Hero = () => {
               </p>
 
               <h1 className="font-heading text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl xl:text-[4.25rem]">
-                YouTube growth,{' '}
-                <span className="gradient-text">delivered.</span>
+                <span className="block">
+                  YouTube{' '}
+                  <span className="gradient-text">automation</span>
+                </span>
+                <span className="mt-1 block">at scale.</span>
               </h1>
 
               <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                Watch time, subscribers, monetization packages, and channel
-                marketplace — order everything from the {site.name} mobile app.
+                Our core is YouTube automation across hundreds of channels —
+                plus watch time, subscribers, monetization, and marketplace
+                services in the {site.name} app.
               </p>
             </div>
 
@@ -51,26 +55,26 @@ const Hero = () => {
                 Download app
               </Button>
               <Button
-                render={<Link href="/services" />}
+                render={<Link href="/automation" />}
                 variant="outline"
                 className="h-12 cursor-pointer rounded-full border-white/15 bg-white/5 px-7 text-base font-semibold text-white hover:border-primary/50 hover:bg-primary/10"
               >
-                Explore services
+                See automation
               </Button>
             </div>
 
             <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground lg:justify-start">
               <span className="inline-flex items-center gap-2">
                 <span className="size-1.5 rounded-full bg-success" />
-                App ordering & wallet
+                {site.channelsExperience} channels experience
               </span>
               <span className="inline-flex items-center gap-2">
                 <span className="size-1.5 rounded-full bg-amber" />
-                Verified channel deals
+                Monetization & growth
               </span>
               <span className="inline-flex items-center gap-2">
                 <span className="size-1.5 rounded-full bg-primary" />
-                Real support tickets
+                App ordering & support
               </span>
             </div>
           </motion.div>
@@ -89,7 +93,7 @@ const Hero = () => {
             >
               <Image
                 src="/images/mockups/hero-showcase.png"
-                alt="YT Success Studio mobile app — home, watch time orders, and monetization"
+                alt="Success Studio mobile app — home, watch time orders, and monetization"
                 width={1600}
                 height={1200}
                 className="h-auto w-full drop-shadow-[0_50px_100px_rgba(245,32,39,0.32)]"

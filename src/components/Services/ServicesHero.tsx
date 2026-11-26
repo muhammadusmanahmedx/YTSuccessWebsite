@@ -20,16 +20,16 @@ export default function ServicesHero() {
             <div>
               <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-primary">
                 <span className="size-1.5 rounded-full bg-primary" />
-                Custom growth for every channel
+                Alongside {site.channelsExperience} channels of automation
               </span>
               <h1 className="mt-5 font-heading text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl">
-                YouTube growth{' '}
+                Growth{' '}
                 <span className="text-primary">services</span> that deliver
               </h1>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
                 Watch time, subscribers, monetization packages, and channel
-                marketplace — order in the app, track delivery, talk to real
-                support.
+                marketplace — ordered in the app, backed by the same team
+                running YouTube automation at scale.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button

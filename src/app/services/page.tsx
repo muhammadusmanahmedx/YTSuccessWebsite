@@ -8,7 +8,7 @@ import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Services',
-  description: `YouTube watch time, subscribers, channel monetization, and buy/sell channel marketplace services from ${site.name}.`,
+  description: `Growth services alongside YouTube automation — watch time, subscribers, monetization, and marketplace from ${site.name}.`,
 }
 
 export default function ServicesPage() {

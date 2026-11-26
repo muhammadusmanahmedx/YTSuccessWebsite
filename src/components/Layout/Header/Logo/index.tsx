@@ -14,7 +14,7 @@ const Logo: React.FC = () => {
         priority
       />
       <span className="font-heading text-base font-semibold tracking-tight text-white sm:text-lg">
-        YT Success <span className="text-primary">Studio</span>
+        Success <span className="text-primary">Studio</span>
       </span>
     </Link>
   )

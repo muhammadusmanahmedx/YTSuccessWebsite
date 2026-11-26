@@ -38,7 +38,7 @@ export default function TeamSection() {
               <img
                 src={member.image}
                 alt={member.name}
-                className="absolute inset-0 size-full object-cover opacity-90 transition duration-500 group-hover:scale-105"
+                className="absolute inset-0 size-full object-cover object-top opacity-90 transition duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
               <div className="absolute inset-x-3 bottom-3 rounded-xl border border-white/10 bg-black/55 px-3 py-3 backdrop-blur-md">

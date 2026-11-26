@@ -5,11 +5,14 @@ import { site } from '@/lib/site'
 
 const stats = [
   {
+    value: site.channelsExperience,
+    label: 'Channels automation experience',
+  },
+  {
     value: `${site.yearsInBusiness}+`,
     label: 'Years of industry experience',
   },
   { value: '5', label: 'Core growth services' },
-  { value: 'App', label: 'Mobile ordering live' },
   { value: 'SECP', label: 'Registered company' },
 ]
 

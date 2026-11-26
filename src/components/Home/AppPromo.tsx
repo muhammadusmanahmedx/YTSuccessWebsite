@@ -7,9 +7,9 @@ import PhoneMockup from '@/components/Common/PhoneMockup'
 import { site } from '@/lib/site'
 
 const features = [
+  'YouTube automation workflows & multi-channel ops',
   'Order watch time, subscribers & monetization',
   'Wallet top-ups via card, JazzCash, EasyPaisa & Binance',
-  'Track order status and open support tickets',
   'Channel marketplace — buy & sell verified listings',
 ]
 

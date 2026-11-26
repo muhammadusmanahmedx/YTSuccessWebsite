@@ -126,7 +126,7 @@ export default function TestimonialV2() {
             What our clients say
           </h2>
           <p className="mt-5 max-w-sm text-center text-lg leading-relaxed text-muted-foreground transition-colors">
-            Channel operators, creators, and networks growing with YT Success
+            Channel operators, creators, and networks growing with Success
             Studio.
           </p>
         </div>

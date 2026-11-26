@@ -44,9 +44,9 @@ export default function JourneyTeaser() {
               className="grid grid-cols-2 gap-4"
             >
               {[
+                { value: site.channelsExperience, label: 'Channels experience' },
                 { value: `${site.yearsInBusiness}+`, label: 'Years active' },
-                { value: '3', label: 'Core growth services' },
-                { value: 'App', label: 'Mobile ordering live' },
+                { value: '5', label: 'Growth services' },
                 { value: 'App', label: 'Orders & tickets' },
               ].map((stat) => (
                 <div

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Hero from '@/components/Home/Hero'
 import ServicesPreview from '@/components/Home/ServicesPreview'
+import AutomationTeaser from '@/components/Home/AutomationTeaser'
 import JourneyTeaser from '@/components/Home/JourneyTeaser'
 import AppPromo from '@/components/Home/AppPromo'
 import Testimonials from '@/components/Home/Testimonials'
@@ -18,6 +19,7 @@ export default function Home() {
     <main>
       <Hero />
       <ServicesPreview />
+      <AutomationTeaser />
       <JourneyTeaser />
       <AppPromo />
       <Testimonials />

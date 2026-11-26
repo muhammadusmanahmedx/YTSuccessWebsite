@@ -17,7 +17,7 @@ function buildMessages(input: {
   topics: string
 }) {
   const emailBody = [
-    'New ticket from the YT Success Studio website',
+    'New ticket from the Success Studio website',
     '',
     `Name: ${input.name}`,
     `Email: ${input.email}`,
@@ -36,7 +36,7 @@ function buildMessages(input: {
   ].join('\n')
 
   const to = process.env.CONTACT_EMAIL || site.email
-  const subject = `[YT Success Studio Ticket] ${input.topics}`
+  const subject = `[Success Studio Ticket] ${input.topics}`
 
   return {
     to,
@@ -66,7 +66,7 @@ async function sendViaSmtp(payload: {
   })
 
   await transporter.sendMail({
-    from: `"YT Success Studio Website" <${user}>`,
+    from: `"Success Studio Website" <${user}>`,
     to: payload.to,
     replyTo: payload.email,
     subject: payload.subject,

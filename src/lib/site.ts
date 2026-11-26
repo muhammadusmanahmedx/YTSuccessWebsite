@@ -1,9 +1,12 @@
 export const site = {
-  name: 'YT Success Studio',
-  tagline: 'YouTube growth, delivered.',
+  url: 'https://ytsuccessstudio.com',
+  name: 'Success Studio',
+  tagline: 'YouTube automation, at scale.',
   description:
-    'Watch time, subscribers, channel monetization, and marketplace services — backed by seven years of YouTube growth expertise. Order everything from the YT Success Studio mobile app.',
+    'YouTube automation specialists with experience across hundreds of channels — plus watch time, subscribers, monetization, and marketplace services in the Success Studio mobile app.',
   yearsInBusiness: 7,
+  /** Experience scale — update when you have a precise figure */
+  channelsExperience: '100+',
   email: 'contact.ytsuccessstudio@gmail.com',
   /** Pakistan mobile without + for wa.me */
   whatsapp: '923330537972',
@@ -16,16 +19,16 @@ export const site = {
   playStoreUrl:
     'https://play.google.com/store/apps/details?id=com.ytsuccessstudio.app',
   appStoreUrl: '#',
-  privacyUrl: 'https://play.google.com/store/apps/details?id=com.ytsuccessstudio.app',
+  privacyUrl: 'https://ytsuccessstudio.com/legal/privacy',
+  accountDeletionUrl: 'https://ytsuccessstudio.com/delete-account',
   /** Securities and Exchange Commission of Pakistan */
   secpRegistered: true,
   secpLabel: 'Registered with SECP',
   ceo: {
     name: 'Usman Ali',
     role: 'Founder & CEO',
-    bio: 'Leading YT Success Studio for seven years — from hands-on YouTube growth delivery to a full mobile product and marketplace for creators and operators across Pakistan and beyond.',
-    image:
-      'https://api.dicebear.com/9.x/initials/svg?seed=Usman%20Ali&backgroundColor=f52027&textColor=ffffff&fontSize=40',
+    bio: 'Leading Success Studio for seven years — from hands-on YouTube growth delivery to a full mobile product and marketplace for creators and operators across Pakistan and beyond.',
+    image: '/team/ceo.jpg',
   },
 } as const
 
@@ -33,8 +36,7 @@ export const team = [
   {
     name: 'Usman Ali',
     role: 'Founder & CEO',
-    image:
-      'https://api.dicebear.com/9.x/initials/svg?seed=Usman%20Ali&backgroundColor=f52027&textColor=ffffff&fontSize=36',
+    image: '/team/ceo.jpg',
     featured: true,
   },
   {
@@ -158,7 +160,7 @@ export const journey = [
   {
     year: '2018',
     title: 'The beginning',
-    body: 'YT Success Studio started as a focused YouTube growth operation — helping creators and operators unlock watch time and audience growth with hands-on delivery.',
+    body: 'Success Studio started as a focused YouTube growth operation — helping creators and operators unlock watch time and audience growth with hands-on delivery.',
   },
   {
     year: '2019–2022',
@@ -236,8 +238,8 @@ export const testimonials = [
 
 export const faqs = [
   {
-    q: 'What services do you offer?',
-    a: 'YouTube watch time, subscribers, channel monetization packages, plus buy and sell channel marketplace services — all orderable through the YT Success Studio mobile app.',
+    q: 'What do you specialize in?',
+    a: 'YouTube automation is our core — systems and delivery shaped by experience across hundreds of channels. Alongside that we offer watch time, subscribers, monetization packages, and a buy/sell marketplace in the mobile app.',
   },
   {
     q: 'How do I place an order?',
@@ -245,10 +247,281 @@ export const faqs = [
   },
   {
     q: 'Do you help with monetization?',
-    a: 'Yes. Our monetization package combines watch hours, subscribers, and a dedicated fee so your channel can progress toward YouTube Partner Program readiness.',
+    a: 'Yes. Our monetization package combines watch hours, subscribers, and a dedicated fee so your channel can progress toward YouTube Partner Program readiness — including India and other regions we support.',
   },
   {
     q: 'How can I contact you?',
     a: 'Use the Contact page to submit a query or complaint ticket, or open a support ticket inside the mobile app for order-related help.',
+  },
+]
+
+/**
+ * Automation page — what we do (then results below).
+ * Category cards follow a visual-first grid; fill images in /public/results/.
+ */
+export const automationPitch = {
+  eyebrow: 'What we do',
+  headlineLead: 'Automation meets',
+  headlineAccent: 'results',
+  speech:
+    'Success Studio is a YouTube automation studio first — systems, niches, and delivery shaped by experience across hundreds of channels. Growth services and marketplace sit alongside that core.',
+  statement:
+    'Beyond one-off orders, our automation practice builds channels that can grow, monetize, and exit — with analytics you can verify.',
+  statementAccents: ['automation practice', 'monetize', 'analytics'],
+} as const
+
+/** Four visual pillars — VCASS-style category row */
+export const automationCategories: {
+  id: string
+  label: string
+  title: string
+  body: string
+  image: string
+  pending: boolean
+}[] = [
+  {
+    id: 'systems',
+    label: 'Automation',
+    title: 'Channel systems',
+    body: 'Repeatable workflows for faceless and operator-led channels at scale.',
+    image: '/results/category-automation.jpg',
+    pending: false,
+  },
+  {
+    id: 'monetization',
+    label: 'Monetization',
+    title: 'YPP unlocks',
+    body: 'India and multi-region monetization paths with watch hours and subs.',
+    image: '/results/category-monetization.jpg',
+    pending: false,
+  },
+  {
+    id: 'growth',
+    label: 'Growth',
+    title: 'Delivery ops',
+    body: 'Watch time, subscribers, and packages ordered and tracked in the app.',
+    image: '/results/category-growth.jpg',
+    pending: false,
+  },
+  {
+    id: 'marketplace',
+    label: 'Marketplace',
+    title: 'Buy & sell',
+    body: 'Verified channel listings with analytics and ownership transfer.',
+    image: '/results/category-marketplace.jpg',
+    pending: false,
+  },
+]
+
+/** Headline stats — replace `value` when you have real numbers. */
+export const resultHighlights: {
+  id: string
+  value: string
+  label: string
+  hint: string
+}[] = [
+  {
+    id: 'channels',
+    value: '100+',
+    label: 'Channels experience',
+    hint: 'Automation & growth across hundreds of channels',
+  },
+  {
+    id: 'monetized',
+    value: '—',
+    label: 'Channels monetized',
+    hint: 'Add your total YPP unlocks',
+  },
+  {
+    id: 'automation',
+    value: '—',
+    label: 'Automation deliveries',
+    hint: 'Orders / channels run via automation',
+  },
+  {
+    id: 'watch-hours',
+    value: '—',
+    label: 'Watch hours delivered',
+    hint: 'Qualifying long-form hours',
+  },
+]
+
+/**
+ * Channel case studies — drop screenshots in /public/results/
+ * and fill metrics when ready. `pending: true` shows a “awaiting proof” frame.
+ */
+export const channelResults: {
+  id: string
+  name: string
+  niche: string
+  region: string
+  status: 'Monetized' | 'Automation live' | 'Listed for sale' | 'In progress'
+  summary: string
+  pending: boolean
+  metrics: {
+    subscribers: string
+    watchHours: string
+    views: string
+    revenue: string
+    ratio: string
+  }
+  analyticsImage: string
+  monetizationImage: string
+}[] = [
+  {
+    id: 'case-1',
+    name: 'Featured channel #1',
+    niche: 'Niche TBD',
+    region: 'India',
+    status: 'Monetized',
+    summary:
+      'Placeholder for your first monetized automation channel — swap name, niche, metrics, and Studio screenshots.',
+    pending: true,
+    metrics: {
+      subscribers: '—',
+      watchHours: '—',
+      views: '—',
+      revenue: '—',
+      ratio: '—',
+    },
+    analyticsImage: '/results/case-1-analytics.jpg',
+    monetizationImage: '/results/case-1-monetization.jpg',
+  },
+  {
+    id: 'case-2',
+    name: 'Featured channel #2',
+    niche: 'Niche TBD',
+    region: 'Pakistan / Global',
+    status: 'Automation live',
+    summary:
+      'Placeholder for an automation result — growth curve, retention, and delivery ratios.',
+    pending: true,
+    metrics: {
+      subscribers: '—',
+      watchHours: '—',
+      views: '—',
+      revenue: '—',
+      ratio: '—',
+    },
+    analyticsImage: '/results/case-2-analytics.jpg',
+    monetizationImage: '/results/case-2-monetization.jpg',
+  },
+  {
+    id: 'case-3',
+    name: 'Featured channel #3',
+    niche: 'Niche TBD',
+    region: 'Marketplace',
+    status: 'Listed for sale',
+    summary:
+      'Placeholder for a successful channel available or previously sold — analytics + transfer story.',
+    pending: true,
+    metrics: {
+      subscribers: '—',
+      watchHours: '—',
+      views: '—',
+      revenue: '—',
+      ratio: '—',
+    },
+    analyticsImage: '/results/case-3-analytics.jpg',
+    monetizationImage: '/results/case-3-monetization.jpg',
+  },
+]
+
+/** Monetization proof slots (India YPP, AdSense, etc.). */
+export const monetizationProof: {
+  id: string
+  title: string
+  region: string
+  body: string
+  image: string
+  pending: boolean
+}[] = [
+  {
+    id: 'india-ypp',
+    title: 'India channel monetization',
+    region: 'India',
+    body: 'Slot for India YPP / monetization approval proof and delivery notes.',
+    image: '/results/monetization-india.jpg',
+    pending: true,
+  },
+  {
+    id: 'global-ypp',
+    title: 'Partner Program unlocks',
+    region: 'Multi-region',
+    body: 'Slot for additional monetization certificates and Studio confirmations.',
+    image: '/results/monetization-global.jpg',
+    pending: true,
+  },
+  {
+    id: 'adsense',
+    title: 'Revenue & payout proof',
+    region: 'AdSense / YPP',
+    body: 'Slot for earnings screenshots and payout milestones you choose to share.',
+    image: '/results/monetization-revenue.jpg',
+    pending: true,
+  },
+]
+
+/** Ratio & analytics benchmarks — fill when you have real Studio numbers. */
+export const ratioAnalytics: {
+  id: string
+  label: string
+  value: string
+  description: string
+}[] = [
+  {
+    id: 'watch-sub',
+    label: 'Watch hours / subscriber',
+    value: '—',
+    description: 'Typical qualifying-hours efficiency on delivered campaigns.',
+  },
+  {
+    id: 'retention',
+    label: 'Avg. retention window',
+    value: '—',
+    description: 'Audience retention band we target on automation uploads.',
+  },
+  {
+    id: 'ctr',
+    label: 'Thumbnail CTR band',
+    value: '—',
+    description: 'Click-through range on performing thumbnails / packaging.',
+  },
+  {
+    id: 'rpm',
+    label: 'RPM / revenue band',
+    value: '—',
+    description: 'Monetized niche RPM range from channels you operate or sold.',
+  },
+]
+
+/** Extra analytics screenshot gallery — filenames under /public/results/ */
+export const analyticsGallery: {
+  id: string
+  title: string
+  caption: string
+  image: string
+  pending: boolean
+}[] = [
+  {
+    id: 'analytics-overview',
+    title: 'Studio overview',
+    caption: 'Drop a channel analytics overview screenshot here.',
+    image: '/results/analytics-overview.jpg',
+    pending: true,
+  },
+  {
+    id: 'analytics-audience',
+    title: 'Audience & geography',
+    caption: 'Audience / country mix for a featured automation channel.',
+    image: '/results/analytics-audience.jpg',
+    pending: true,
+  },
+  {
+    id: 'analytics-growth',
+    title: 'Growth curve',
+    caption: 'Subscribers / watch-time growth over a delivery window.',
+    image: '/results/analytics-growth.jpg',
+    pending: true,
   },
 ]

@@ -12,14 +12,14 @@ export default function ServicesPreview() {
       <div className="container">
         <div className="mx-auto mb-14 max-w-2xl text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-primary">
-            Services
+            Alongside automation
           </p>
           <h2 className="font-heading text-3xl font-semibold text-white sm:text-4xl md:text-5xl">
-            Everything your channel needs to grow
+            Growth services in the app
           </h2>
           <p className="mt-4 text-muted-foreground">
-            From qualifying watch hours to marketplace deals — built for
-            operators who ship results.
+            Watch time, subscribers, monetization packages, and channel
+            marketplace — ordered and tracked beside our automation practice.
           </p>
         </div>
 

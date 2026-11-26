@@ -22,7 +22,7 @@ export default function CeoSection() {
               <img
                 src={ceo.image}
                 alt={ceo.name}
-                className="size-full object-cover"
+                className="size-full object-cover object-top"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-4">
                 <p className="font-heading text-lg font-semibold text-white">

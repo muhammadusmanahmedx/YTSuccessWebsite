@@ -16,8 +16,9 @@ const Footer: FC = () => {
           <div className="flex flex-col gap-5 lg:col-span-5">
             <Logo />
             <p className="max-w-md text-[15px] leading-relaxed text-white/55">
-              {site.tagline} Watch time, subscribers, monetization, and channel
-              marketplace — seven years of YouTube growth, now in one mobile app.
+              {site.tagline} YouTube automation across{' '}
+              {site.channelsExperience} channels — plus growth services and
+              marketplace in one mobile app.
             </p>
             <Link
               href={site.mailtoUrl}
@@ -98,7 +99,9 @@ const Footer: FC = () => {
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <p className="text-white/30">YouTube growth, delivered.</p>
+          <Link href="/legal" className="text-white/60 transition-colors hover:text-primary">
+            Terms &amp; Conditions
+          </Link>
         </div>
       </div>
     </footer>
