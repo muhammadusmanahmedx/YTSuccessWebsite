@@ -52,7 +52,7 @@ const Header: React.FC = () => {
 
         <div className="hidden h-10 items-center gap-3 lg:flex">
           <Button
-            render={<Link href={site.playStoreUrl} />}
+            render={<Link href={site.apkUrl} download />}
             size="lg"
             className="h-10 cursor-pointer rounded-full bg-primary px-5 font-medium text-white hover:bg-primary/85"
           >
@@ -93,7 +93,7 @@ const Header: React.FC = () => {
               ))}
               <div className="mt-6 flex w-full flex-col gap-3">
                 <Button
-                  render={<Link href={site.playStoreUrl} />}
+                  render={<Link href={site.apkUrl} download />}
                   size="lg"
                   className="w-full cursor-pointer rounded-full bg-primary text-white"
                 >

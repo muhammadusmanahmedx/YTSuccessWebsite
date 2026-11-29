@@ -40,7 +40,7 @@ export default function ServicesHero() {
                   <ArrowRight className="size-4" />
                 </Button>
                 <Button
-                  render={<Link href={site.playStoreUrl} />}
+                  render={<Link href={site.apkUrl} download />}
                   variant="outline"
                   className="h-12 cursor-pointer rounded-full border-white/15 bg-white/5 px-7 text-base font-semibold text-white hover:border-primary/40"
                 >

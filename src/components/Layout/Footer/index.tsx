@@ -81,15 +81,16 @@ const Footer: FC = () => {
               Get the app
             </h4>
             <p className="mb-4 text-[15px] text-white/55">
-              Order services, manage your wallet, and track delivery from the YT
+              Order services, manage your wallet, and track delivery from the
               Success Studio app.
             </p>
             <Link
-              href={site.playStoreUrl}
+              href={site.apkUrl}
+              download
               className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-primary px-5 py-3 text-sm font-semibold text-white transition hover:bg-primary/85"
             >
-              <Icon icon="mdi:google-play" width={20} height={20} />
-              Download on Google Play
+              <Icon icon="mdi:android" width={20} height={20} />
+              Download APK
             </Link>
           </div>
         </div>

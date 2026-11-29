@@ -72,11 +72,12 @@ export default function AppPromo() {
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href={site.playStoreUrl}
+                href={site.apkUrl}
+                download
                 className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white transition hover:bg-primary/85"
               >
-                <Icon icon="mdi:google-play" width={20} height={20} />
-                Download on Google Play
+                <Icon icon="mdi:android" width={20} height={20} />
+                Download APK
               </Link>
               <Link
                 href="/services"

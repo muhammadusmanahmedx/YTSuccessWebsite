@@ -77,7 +77,7 @@ export default function Faqs01({ defaultValue }: { defaultValue?: string }) {
             </div>
           </div>
           <Button
-            render={<Link href={site.playStoreUrl} />}
+            render={<Link href={site.apkUrl} download />}
             size="sm"
             className="cursor-pointer rounded-full bg-primary px-4 text-white hover:bg-primary/85"
           >

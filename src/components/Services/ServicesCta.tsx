@@ -21,7 +21,7 @@ export default function ServicesCta() {
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button
-                render={<Link href={site.playStoreUrl} />}
+                render={<Link href={site.apkUrl} download />}
                 className="h-12 cursor-pointer rounded-full bg-white px-7 text-base font-semibold text-primary hover:bg-white/90"
               >
                 Download app

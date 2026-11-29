@@ -68,7 +68,7 @@ export default function AboutPage() {
               Explore services
             </Button>
             <Button
-              render={<Link href={site.playStoreUrl} />}
+              render={<Link href={site.apkUrl} download />}
               variant="outline"
               className="h-11 cursor-pointer rounded-full border-white/15 px-6 font-semibold text-white hover:border-primary/40"
             >
@@ -98,7 +98,7 @@ export default function AboutPage() {
             </p>
             <div className="mt-4 flex flex-wrap justify-center gap-4">
               <Button
-                render={<Link href={site.playStoreUrl} />}
+                render={<Link href={site.apkUrl} download />}
                 className="h-11 cursor-pointer rounded-full bg-primary px-6 font-semibold text-white hover:bg-primary/85"
               >
                 Download app

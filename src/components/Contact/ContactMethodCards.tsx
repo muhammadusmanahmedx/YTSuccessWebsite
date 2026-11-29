@@ -33,7 +33,7 @@ const cards = [
     icon: Headphones,
     title: 'In-app support',
     description: 'Existing customers can open tickets inside the app.',
-    href: site.playStoreUrl,
+    href: site.apkUrl,
     action: 'Get the app',
     external: false,
   },
@@ -50,6 +50,7 @@ export default function ContactMethodCards() {
               <Link
                 key={card.title}
                 href={card.href}
+                download={card.href.endsWith('.apk') || undefined}
                 {...(card.external
                   ? { target: '_blank', rel: 'noopener noreferrer' }
                   : {})}

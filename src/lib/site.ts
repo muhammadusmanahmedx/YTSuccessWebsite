@@ -18,6 +18,8 @@ export const site = {
   },
   playStoreUrl:
     'https://play.google.com/store/apps/details?id=com.ytsuccessstudio.app',
+  /** Direct APK download (served from public/download). */
+  apkUrl: '/download/success-studio.apk',
   appStoreUrl: '#',
   privacyUrl: 'https://ytsuccessstudio.com/legal/privacy',
   accountDeletionUrl: 'https://ytsuccessstudio.com/delete-account',

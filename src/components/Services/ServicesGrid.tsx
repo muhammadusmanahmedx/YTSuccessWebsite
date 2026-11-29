@@ -74,7 +74,8 @@ export default function ServicesGrid() {
                 </p>
                 <div className="mt-6 flex items-center justify-between gap-3">
                   <Link
-                    href={site.playStoreUrl}
+                    href={site.apkUrl}
+                    download
                     className={cn(
                       'inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition',
                       featured

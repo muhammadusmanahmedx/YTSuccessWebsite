@@ -25,7 +25,7 @@ export default function AutomationCta() {
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Button
-              render={<Link href={site.playStoreUrl} />}
+              render={<Link href={site.apkUrl} download />}
               className="h-12 cursor-pointer rounded-full bg-primary px-7 font-semibold text-white hover:bg-primary/85"
             >
               Download app

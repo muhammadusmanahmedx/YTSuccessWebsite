@@ -52,7 +52,7 @@ export default function AboutHero() {
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button
-                render={<Link href={site.playStoreUrl} />}
+                render={<Link href={site.apkUrl} download />}
                 className="h-12 cursor-pointer rounded-full bg-primary px-7 text-base font-semibold text-white hover:bg-primary/85"
               >
                 Download app
