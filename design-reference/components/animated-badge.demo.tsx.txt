@@ -1,0 +1,11 @@
+import { AnimatedBadge } from "@/components/ui/animated-badge";
+
+export default function AnimatedBadgeDemo() {
+  return(
+  <AnimatedBadge
+  text="Introducing Eldora ui"
+  color="#22d3ee"
+  href="/docs/components/animated-badge"
+/>
+)
+}
