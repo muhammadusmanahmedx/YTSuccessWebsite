@@ -32,8 +32,7 @@ export const POLICY_META = {
   website: 'https://ytsuccessstudio.com',
   supportEmail: 'contact.ytsuccessstudio@gmail.com',
   country: 'Pakistan',
-  address: 'Portion # 1, AL Hafeez Plaza Near Haji Iqbal Masjid, New Chakra, Rawalpindi ',
-} as const;
+ } as const;
 
 const p = (text: string): Block => ({ p: text });
 const ul = (items: string[]): Block => ({ ul: items });
@@ -329,10 +328,10 @@ const S20: PolicySection = {
   blocks: [
     p('If you have questions, concerns, complaints, or requests regarding these Terms & Conditions, you can contact us through the following official channels:'),
     p('Registered Business Name: YT Success Studio (Pvt) Ltd.'),
-    p('Brand / App Name: Success Studio'),
+    p('App Name: Success Studio'),
     p('Website: https://ytsuccessstudio.com'),
     p('Support Email: contact.ytsuccessstudio@gmail.com'),
-    p('Country: Pakistan'),
+    p('Business Address: Portion # 1, AL Hafeez Plaza Near Haji Iqbal Masjid, New Chakra, Rawalpindi, Pakistan'),
     p('We aim to review customer inquiries and provide appropriate assistance through our official support channels.'),
   ],
 };
@@ -345,9 +344,9 @@ export const POLICIES: PolicyDoc[] = [
     header: [
       'Effective Date: November 11, 2026',
       'Registered Business Name: YT Success Studio (Pvt) Ltd.',
-      'Brand / App Name: Success Studio',
+      'App Name: Success Studio',
       'Website: https://ytsuccessstudio.com',
-      'Country of Operation: Pakistan',
+      'Business Address: Portion # 1, AL Hafeez Plaza Near Haji Iqbal Masjid, New Chakra, Rawalpindi, Pakistan',
       'Contact Email: contact.ytsuccessstudio@gmail.com',
     ],
     sections: [
