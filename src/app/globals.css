@@ -10,7 +10,9 @@
   --spacing-8xl: 75rem;
   --blur-220: 220px;
   --blur-400: 400px;
-  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-app: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
   --font-body: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -46,51 +48,51 @@
 
 :root {
   --radius: 0.875rem;
-  --background: #0b0707;
-  --foreground: #f4ecea;
-  --card: #1a1313;
-  --card-foreground: #f4ecea;
-  --popover: #141010;
-  --popover-foreground: #f4ecea;
-  --primary: #f52027;
+  --background: #0b0a0d;
+  --foreground: #f5f1ee;
+  --card: #131217;
+  --card-foreground: #f5f1ee;
+  --popover: #131217;
+  --popover-foreground: #f5f1ee;
+  --primary: #e5112a;
   --primary-foreground: #fcfcfc;
-  --secondary: #241a1a;
-  --secondary-foreground: #f4ecea;
-  --muted: #170f10;
-  --muted-foreground: #9b8f8d;
-  --accent: #ffb020;
+  --secondary: #1c1a21;
+  --secondary-foreground: #f5f1ee;
+  --muted: #0f0e12;
+  --muted-foreground: #b3aba9;
+  --accent: #ff9f2e;
   --accent-foreground: #0b0707;
-  --destructive: #f52027;
+  --destructive: #e5112a;
   --border: rgba(255, 255, 255, 0.08);
-  --input: #261c1d;
-  --ring: rgba(245, 32, 39, 0.55);
-  --amber: #ffb020;
+  --input: #1c1a21;
+  --ring: rgba(255, 77, 94, 0.55);
+  --amber: #ff9f2e;
   --success: #2ecf7a;
-  --panel: #1a1313;
-  --elevated: #141010;
+  --panel: #131217;
+  --elevated: #0f0e12;
   --glow: rgba(94, 0, 0, 0.55);
   --glow-soft: rgba(245, 29, 49, 0.18);
 }
 
 .dark {
-  --background: #0b0707;
-  --foreground: #f4ecea;
-  --card: #1a1313;
-  --card-foreground: #f4ecea;
-  --popover: #141010;
-  --popover-foreground: #f4ecea;
-  --primary: #f52027;
+  --background: #0b0a0d;
+  --foreground: #f5f1ee;
+  --card: #131217;
+  --card-foreground: #f5f1ee;
+  --popover: #131217;
+  --popover-foreground: #f5f1ee;
+  --primary: #e5112a;
   --primary-foreground: #fcfcfc;
-  --secondary: #241a1a;
-  --secondary-foreground: #f4ecea;
-  --muted: #170f10;
-  --muted-foreground: #9b8f8d;
-  --accent: #ffb020;
+  --secondary: #1c1a21;
+  --secondary-foreground: #f5f1ee;
+  --muted: #0f0e12;
+  --muted-foreground: #b3aba9;
+  --accent: #ff9f2e;
   --accent-foreground: #0b0707;
-  --destructive: #f52027;
+  --destructive: #e5112a;
   --border: rgba(255, 255, 255, 0.08);
-  --input: #261c1d;
-  --ring: rgba(245, 32, 39, 0.55);
+  --input: #1c1a21;
+  --ring: rgba(255, 77, 94, 0.55);
 }
 
 @layer base {

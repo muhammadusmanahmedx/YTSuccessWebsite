@@ -1,9 +1,17 @@
 export const site = {
   url: 'https://ytsuccessstudio.com',
-  name: 'Success Studio',
-  tagline: 'YouTube automation, at scale.',
+  /** Company brand. */
+  name: 'YT Success Studio',
+  legalName: 'YT Success Studio (Pvt) Ltd.',
+  /** The company's Android app. */
+  appName: 'Success Studio',
+  appVersion: '1.0.25',
+  appSize: 'about 80 MB',
+  /** Real total of customers in the app. */
+  customers: '5,836+',
+  tagline: 'YouTube growth, built to monetize.',
   description:
-    'YouTube automation specialists with experience across hundreds of channels — plus watch time, subscribers, monetization, and marketplace services in the Success Studio mobile app.',
+    'YT Success Studio runs YouTube automation, watch time, subscriber and monetization services. Order, pay and track everything in Success Studio, our Android app.',
   yearsInBusiness: 7,
   /** Experience scale — update when you have a precise figure */
   channelsExperience: '100+',
@@ -31,6 +39,10 @@ export const site = {
     role: 'Founder & CEO',
     bio: 'Leading Success Studio for seven years — from hands-on YouTube growth delivery to a full mobile product and marketplace for creators and operators across Pakistan and beyond.',
     image: '/team/ceo.jpg',
+  },
+  developer: {
+    name: 'Usman',
+    url: 'https://usmans.vercel.app/',
   },
 } as const
 

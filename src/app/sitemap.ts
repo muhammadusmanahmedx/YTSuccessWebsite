@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ['', 1, 'weekly'],
     ['/services', 0.9, 'monthly'],
     ['/automation', 0.9, 'monthly'],
-    ['/results', 0.8, 'monthly'],
+    ['/app', 0.9, 'monthly'],
     ['/about', 0.7, 'monthly'],
     ['/contact', 0.7, 'yearly'],
     ['/legal', 0.4, 'yearly'],

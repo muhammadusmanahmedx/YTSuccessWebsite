@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
+import LegalShell from '@/components/Legal/LegalShell'
 import { POLICIES, POLICY_META } from '@/lib/policies'
 
 export const metadata: Metadata = {
@@ -8,72 +9,41 @@ export const metadata: Metadata = {
   description: 'Terms, privacy, refunds, delivery, payments and channel policies.',
 }
 
-const GROUPS = [
-  { label: 'Terms', slugs: ['terms'] },
-  { label: 'Privacy & Payments', slugs: ['privacy', 'refund', 'payments'] },
-  { label: 'Services', slugs: ['delivery', 'channel-monetization'] },
-]
-
 export default function LegalIndexPage() {
   return (
-    <main className="pb-20 pt-28 sm:pt-36">
-      <div className="container max-w-3xl">
-        <h1 className="font-heading text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-          Policies
-        </h1>
-        <p className="mb-10 mt-3 text-white/55">
-          Effective {POLICY_META.effectiveDate}. Select a policy to read it.
-        </p>
-
-        {GROUPS.map((group) => (
-          <section key={group.label} className="mb-8">
-            <h2 className="mb-3 text-sm font-semibold uppercase tracking-wider text-primary">
-              {group.label}
-            </h2>
-            <div className="space-y-3">
-              {POLICIES.filter((p) => group.slugs.includes(p.slug)).map((policy) => (
-                <Link
-                  key={policy.slug}
-                  href={`/legal/${policy.slug}`}
-                  className="surface-box flex items-center justify-between gap-4 p-5 transition-colors hover:border-primary/40"
-                >
-                  <div>
-                    <p className="font-heading text-lg font-medium text-white">
-                      {policy.title}
-                    </p>
-                    <p className="mt-1 text-sm text-white/50">{policy.summary}</p>
-                  </div>
-                  <ChevronRight className="size-5 shrink-0 text-white/40" />
-                </Link>
-              ))}
-            </div>
-          </section>
-        ))}
-
-        <section className="mb-8">
-          <h2 className="mb-3 text-sm font-semibold uppercase tracking-wider text-primary">
-            Account
-          </h2>
+    <LegalShell>
+      <span className="font-mono text-xs tracking-[0.1em] text-[#FF4D5E]">LEGAL</span>
+      <h1 className="m-0 font-heading text-[clamp(36px,4.4vw,56px)] font-extrabold leading-[1.04] tracking-[-0.04em]">
+        Policies
+      </h1>
+      <p className="m-0 font-mono text-[13px] text-[#8E8684]">Effective {POLICY_META.effectiveDate}</p>
+      <div className="h-px bg-white/[0.08]" />
+      <div className="flex flex-col gap-3">
+        {POLICIES.map((policy) => (
           <Link
-            href="/delete-account"
-            className="surface-box flex items-center justify-between gap-4 p-5 transition-colors hover:border-primary/40"
+            key={policy.slug}
+            href={`/legal/${policy.slug}`}
+            className="yt-lift flex items-center justify-between gap-4 rounded-[20px] border border-white/[0.08] bg-[#131217] p-5"
           >
-            <div>
-              <p className="font-heading text-lg font-medium text-white">
-                Delete Account
-              </p>
-              <p className="mt-1 text-sm text-white/50">
-                How to request deletion of your account and data
-              </p>
-            </div>
+            <span>
+              <span className="block font-heading text-lg font-bold text-white">{policy.title}</span>
+              <span className="mt-1 block text-sm text-[#A8A0A0]">{policy.summary}</span>
+            </span>
             <ChevronRight className="size-5 shrink-0 text-white/40" />
           </Link>
-        </section>
-
-        <p className="mt-8 text-sm text-white/45">
-          Questions? Contact {POLICY_META.supportEmail}
-        </p>
+        ))}
+        <Link
+          href="/delete-account"
+          className="yt-lift flex items-center justify-between gap-4 rounded-[20px] border border-white/[0.08] bg-[#131217] p-5"
+        >
+          <span>
+            <span className="block font-heading text-lg font-bold text-white">Delete my account</span>
+            <span className="mt-1 block text-sm text-[#A8A0A0]">How to request deletion of your account and data</span>
+          </span>
+          <ChevronRight className="size-5 shrink-0 text-white/40" />
+        </Link>
       </div>
-    </main>
+      <p className="m-0 text-sm text-white/45">Questions? Contact {POLICY_META.supportEmail}</p>
+    </LegalShell>
   )
 }

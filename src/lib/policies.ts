@@ -27,6 +27,7 @@ export type PolicyDoc = {
 
 export const POLICY_META = {
   business: 'Success Studio',
+  legalName: 'YT Success Studio (Pvt) Ltd.',
   effectiveDate: 'November 11, 2026',
   website: 'https://ytsuccessstudio.com',
   supportEmail: 'contact.ytsuccessstudio@gmail.com',
@@ -51,7 +52,7 @@ const S1: PolicySection = {
 const S2: PolicySection = {
   heading: '2. About Success Studio',
   blocks: [
-    p('Success Studio is an independent digital services business based in Pakistan.'),
+    p('Success Studio is operated by YT Success Studio (Pvt) Ltd., an independent digital services company registered in Pakistan.'),
     p('We provide services directly to customers through our official mobile application and website.'),
     p('Success Studio is not affiliated with, endorsed by, sponsored by, or officially connected to YouTube or Google LLC.'),
     p('All YouTube-related trademarks, names, and logos belong to their respective owners.'),
@@ -163,6 +164,7 @@ const S8: PolicySection = {
       'Duplicate payments and verified payment errors will be investigated and corrected where applicable.',
     ]),
     p('All refund requests are subject to verification and review.'),
+    p('Refund Turnaround Time: Approved refunds for canceled or undelivered orders are processed instantly upon cancellation or approval back to the customer’s Success Studio wallet balance.'),
     p('Nothing in this policy limits any consumer rights that cannot legally be excluded under applicable law.'),
     p('To request a refund or report a payment issue, contact:'),
     bold('channelaccess.ytsuccessstudio@gmail.com'),
@@ -325,7 +327,8 @@ const S20: PolicySection = {
   heading: '20. Contact Information',
   blocks: [
     p('If you have questions, concerns, complaints, or requests regarding these Terms & Conditions, you can contact us through the following official channels:'),
-    p('Business Name: Success Studio'),
+    p('Registered Business Name: YT Success Studio (Pvt) Ltd.'),
+    p('Brand / App Name: Success Studio'),
     p('Website: https://ytsuccessstudio.com'),
     p('Support Email: contact.ytsuccessstudio@gmail.com'),
     p('Country: Pakistan'),
@@ -340,7 +343,8 @@ export const POLICIES: PolicyDoc[] = [
     summary: 'Full terms · all 20 sections',
     header: [
       'Effective Date: November 11, 2026',
-      'Business Name: Success Studio',
+      'Registered Business Name: YT Success Studio (Pvt) Ltd.',
+      'Brand / App Name: Success Studio',
       'Website: https://ytsuccessstudio.com',
       'Country of Operation: Pakistan',
       'Contact Email: contact.ytsuccessstudio@gmail.com',

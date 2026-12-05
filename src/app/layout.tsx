@@ -1,25 +1,35 @@
 import type { Metadata } from 'next'
-import { Manrope, Sora } from 'next/font/google'
+import { Bricolage_Grotesque, JetBrains_Mono, Manrope, Sora } from 'next/font/google'
 import './globals.css'
+import './motion.css'
 import Header from '@/components/Layout/Header'
 import Footer from '@/components/Layout/Footer'
-import ScrollToTop from '@/components/ScrollToTop'
-import ScrollUp from '@/components/Common/ScrollUp'
-import DownloadAppFloat from '@/components/Common/DownloadAppFloat'
-import PageAtmosphere from '@/components/Common/PageAtmosphere'
-import Aoscompo from '@/utils/aos'
+import MotionProvider from '@/components/motion/MotionProvider'
 import { site } from '@/lib/site'
 
-const sora = Sora({
+const bricolage = Bricolage_Grotesque({
   subsets: ['latin'],
-  variable: '--font-sora',
-  weight: ['500', '600', '700'],
+  variable: '--font-bricolage',
+  weight: ['500', '600', '700', '800'],
 })
 
 const manrope = Manrope({
   subsets: ['latin'],
   variable: '--font-manrope',
-  weight: ['400', '500', '600', '700'],
+  weight: ['300', '400', '500', '600', '700', '800'],
+})
+
+const jetbrains = JetBrains_Mono({
+  subsets: ['latin'],
+  variable: '--font-jetbrains',
+  weight: ['500'],
+})
+
+/** The Success Studio app uses Sora; the app demo phones match it. */
+const sora = Sora({
+  subsets: ['latin'],
+  variable: '--font-sora',
+  weight: ['600', '700'],
 })
 
 export const metadata: Metadata = {
@@ -37,7 +47,8 @@ export const metadata: Metadata = {
     'watch time',
     'YouTube subscribers',
     'channel monetization',
-    'Success Studio',
+    'YT Success Studio',
+    'Success Studio app',
   ],
   robots: { index: true, follow: true },
   icons: {
@@ -67,6 +78,7 @@ const jsonLd = {
       '@type': 'Organization',
       '@id': `${site.url}/#organization`,
       name: site.name,
+      legalName: site.legalName,
       url: site.url,
       logo: `${site.url}/brand/logo.png`,
       email: site.email,
@@ -89,20 +101,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
-      <body className={`${sora.variable} ${manrope.variable} relative font-sans`}>
+      <body
+        className={`${bricolage.variable} ${manrope.variable} ${jetbrains.variable} ${sora.variable} relative font-sans`}
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <PageAtmosphere />
-        <Aoscompo>
-          <ScrollUp />
+        <MotionProvider />
+        <div id="top" className="yt-page">
           <Header />
           {children}
           <Footer />
-        </Aoscompo>
-        <DownloadAppFloat />
-        <ScrollToTop />
+        </div>
       </body>
     </html>
   )
