@@ -32,6 +32,7 @@ export const POLICY_META = {
   website: 'https://ytsuccessstudio.com',
   supportEmail: 'contact.ytsuccessstudio@gmail.com',
   country: 'Pakistan',
+  address: 'Portion # 1, AL Hafeez Plaza Near Haji Iqbal Masjid, New Chakra, Rawalpindi ',
 } as const;
 
 const p = (text: string): Block => ({ p: text });
